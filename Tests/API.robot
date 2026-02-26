@@ -1,8 +1,7 @@
 *** Settings ***
 Library     RequestsLibrary
 Library     Collections
-Library     BuiltIn
-
+Library     B
 *** Variables ***
 ${BASE_URL}    https://api.coingecko.com
 ${ENDPOINT}    /api/v3/coins/bitcoin
